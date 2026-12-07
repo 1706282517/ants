@@ -28,6 +28,7 @@ class Place:
         # BEGIN Problem 2
         if exit is not None:
             exit.entrance = self
+        "*** YOUR CODE HERE ***"
         # END Problem 2
 
     def add_insect(self, insect):
@@ -145,6 +146,7 @@ class Ant(Insect):
         if not hasattr(self, 'is_doubled'):
             self.is_doubled = True
             self.damage *= 2
+        "*** YOUR CODE HERE ***"
         # END Problem 12
 
 
@@ -163,6 +165,7 @@ class HarvesterAnt(Ant):
         """
         # BEGIN Problem 1
         gamestate.food += 1
+        "*** YOUR CODE HERE ***"
         # END Problem 1
 
 
@@ -272,6 +275,7 @@ class FireAnt(Ant):
         if self.health <= 0:
             for bee in list(place.bees):
                 bee.reduce_health(self.damage)
+        "*** YOUR CODE HERE ***"
         # END Problem 5
 
 # BEGIN Problem 6
@@ -327,11 +331,13 @@ class ContainerAnt(Ant):
     def can_contain(self, other):
         # BEGIN Problem 8a
         return self.ant_contained is None and not other.is_container
+        "*** YOUR CODE HERE ***"
         # END Problem 8a
 
     def store_ant(self, ant):
         # BEGIN Problem 8a
         self.ant_contained = ant
+        "*** YOUR CODE HERE ***"
         # END Problem 8a
 
     def remove_ant(self, ant):
@@ -353,6 +359,7 @@ class ContainerAnt(Ant):
         # BEGIN Problem 8a
         if self.ant_contained is not None:
             self.ant_contained.action(gamestate)
+        "*** YOUR CODE HERE ***"
         # END Problem 8a
 
     def double(self):
@@ -405,6 +412,7 @@ class Water(Place):
         super().add_insect(insect)
         if not insect.is_waterproof:
             insect.reduce_health(insect.health)
+        "*** YOUR CODE HERE ***"
         # END Problem 10
 
 # BEGIN Problem 11
@@ -440,6 +448,7 @@ class QueenAnt(ThrowerAnt):
             if place.ant is not None:
                 place.ant.double()
             place = place.exit
+        "*** YOUR CODE HERE ***"
         # END Problem 12
 
     def reduce_health(self, amount):
@@ -450,6 +459,7 @@ class QueenAnt(ThrowerAnt):
         super().reduce_health(amount)
         if self.health <= 0:
             ants_lose()
+        "*** YOUR CODE HERE ***"
         # END Problem 12
 
 
@@ -477,6 +487,7 @@ class NinjaAnt(Ant):
         # BEGIN Problem Optional 1
         for bee in list(self.place.bees):
             bee.reduce_health(self.damage)
+        "*** YOUR CODE HERE ***"
         # END Problem Optional 1
 
 ############
